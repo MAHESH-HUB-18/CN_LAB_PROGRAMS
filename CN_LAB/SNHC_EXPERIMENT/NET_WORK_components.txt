@@ -1,0 +1,153 @@
+# // STANDARD NETWORK HARBWARE COMPONENTS //
+
+C:\Users\MAHESH MUDHIRAJ>ipconfig
+
+Windows IP Configuration
+
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 5:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::fb2d:5658:19ad:4d34%4
+   IPv4 Address. . . . . . . . . . . : 10.12.5.244
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . : 10.12.0.1
+
+C:\Users\MAHESH MUDHIRAJ>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : MAHESHPODDUTURI
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-31-F3-1E-64
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8851BE WiFi 6 802.11ax PCIe Adapter #2
+   Physical Address. . . . . . . . . : 3E-8D-3D-55-37-E6
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 5:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8851BE WiFi 6 802.11ax PCIe Adapter #5
+   Physical Address. . . . . . . . . : 3A-8D-3D-55-37-E6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8851BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 38-8D-3D-55-37-E6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::fb2d:5658:19ad:4d34%4(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.12.5.244(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Lease Obtained. . . . . . . . . . : 20 December 2026 09:25:08
+   Lease Expires . . . . . . . . . . : 20 December 2026 15:25:08
+   Default Gateway . . . . . . . . . : 10.12.0.1
+   DHCP Server . . . . . . . . . . . : 10.12.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 70815037
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-66-A2-B7-9C-EB-E8-F2-0D-23
+   DNS Servers . . . . . . . . . . . : 119.235.48.3
+                                       119.235.48.2
+                                       8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\MAHESH MUDHIRAJ>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\MAHESH MUDHIRAJ>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=22ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=18ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=16ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=16ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 16ms, Maximum = 22ms, Average = 18ms
+
+C:\Users\MAHESH MUDHIRAJ>nslookup google.com
+Server:  ns2.dvpl.in
+Address:  119.235.48.3
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1015::65
+          2404:6800:4000:1015::8a
+          2404:6800:4000:1015::64
+          2404:6800:4000:1015::8b
+          142.251.126.101
+          142.251.126.113
+          142.251.126.102
+          142.251.126.100
+          142.251.126.138
+          142.251.126.139
+
+
+C:\Users\MAHESH MUDHIRAJ>tracert google.com
+
+Tracing route to google.com [142.251.126.138]
+over a maximum of 30 hops:
+
+  1     6 ms     1 ms     1 ms  10.12.0.1
+  2    15 ms     5 ms     4 ms  53.235.119.static-hyd.dvpl [119.235.53.129]
+  3     3 ms     3 ms     3 ms  static-1.151.194.14-tataidc.co.in [14.194.151.1]
+  4    18 ms    15 ms    15 ms  10.129.226.218
+  5     *        *        *     Request timed out.
+  6     *        *        *     Request timed out.
+  7    32 ms    20 ms    22 ms  72.14.210.20
+  8    23 ms    23 ms    17 ms  cn-in-f138.1e100.net [142.251.126.138]
+
+Trace complete.
+
+C:\Users\MAHESH MUDHIRAJ>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+00-FF-31-F3-1E-64   Media disconnected
